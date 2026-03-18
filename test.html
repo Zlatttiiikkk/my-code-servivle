@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Тест</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="ticker-wrapper">
+    <div class="ticker">
+      <span>настольная игра&nbsp;&nbsp;настольная игра&nbsp;&nbsp;настольная игра&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <main class="main-content">
+
+    <!-- Заголовок -->
+    <h1 class="title">Тест</h1>
+
+    <!-- Кнопка начать -->
+    <div id="startBlock">
+      <button class="btn" id="startTestBtn">Пройти тест</button>
+    </div>
+
+    <!-- Блок вопросов -->
+    <div id="testBlock" style="display:none;">
+      <p id="questionText" class="test-question"></p>
+
+      <div id="answersBlock"></div>
+
+      <button class="btn small-btn" id="nextBtn" style="display:none;">Далее</button>
+    </div>
+
+    <!-- Итог -->
+    <div id="resultBlock" style="display:none;">
+      <h2 class="result-title">Результат</h2>
+      <p id="resultText" class="result-text"></p>
+
+      <button class="btn" onclick="window.location.href='index.html'">Назад на главную</button>
+    </div>
+
+  </main>
+
+  <script src="test.js"></script>
+</body>
+</html>

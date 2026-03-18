@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Карточки</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="ticker-wrapper">
+    <div class="ticker">
+      <span>настольная игра&nbsp;&nbsp;настольная игра&nbsp;&nbsp;настольная игра&nbsp;&nbsp;</span>
+    </div>
+  </div>
+
+  <main class="main-content">
+
+    <!-- Заголовок -->
+    <h1 class="title">Карточки</h1>
+
+    <!-- Блок карточек -->
+    <div class="cards-container">
+
+      <!-- Карточка 1 -->
+      <div class="card">
+        <img src="card1.png" alt="Картинка 1" class="card-img">
+
+        <div class="card-text">
+          <p>Карточка професси.Эта карта определяет роль человека в игре, 
+            у каждой професси есть свои плюсы, которые облегчают ход игры и помогают команде</p>
+
+          <button class="btn small-btn" onclick="window.location.href='proffesions.html'">
+            Подробнее
+          </button>
+        </div>
+      </div>
+
+      <!-- Карточка 2 -->
+      <div class="card">
+        <img src="card2.png" alt="Картинка 2" class="card-img">
+
+        <div class="card-text">
+          <p>Карточка Шанс. Эта карта дает: ускорение хода, дополнительный ресурс, 
+            возможность избежать угрозы.<br>
+            Примеры: «Нашёл огнетушитель», 
+            «Встретил спасателя», «Обнаружил запасной выход» <br></p>
+        </div>
+      </div>
+
+      <!-- Карточка 3 -->
+      <div class="card">
+        <img src="card3.png" alt="Картинка 3" class="card-img">
+
+        <div class="card-text">
+          <p> Карточка Угроза. Усложняет игру: потеря хода, расход ресурса.<br>
+            Примеры: «Задымление», «Паника в толпе», «Заблокирован выход» <br>
+        </p>
+        </div>
+      </div>
+
+      <!-- Карточка 4 -->
+      <div class="card">
+        <img src="card4.png" alt="Картинка 4" class="card-img">
+
+        <div class="card-text">
+          <p> Карточка Знание. Это карта с тестовым вопросом. Если игрок отвечает правильно — получает дополнительный ресурс (аптечку, маску, воду).
+            Если ошибается — теряет ресурс и получает «угрозу»</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Кнопка назад -->
+    <div class="back-btn-wrapper">
+      <button class="btn" onclick="window.location.href='index.html'">
+        Назад на главную
+      </button>
+    </div>
+
+  </main>
+
+</body>
+</html>
